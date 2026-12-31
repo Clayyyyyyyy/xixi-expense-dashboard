@@ -200,33 +200,33 @@
 "use strict";
 const DATA = /*DATA_START*/
 {
- "generated_for_date": "2026-12-30",
+ "generated_for_date": "2026-12-31",
  "overview": {
   "ym": "2026-12",
   "prev_ym": "2026-11",
   "month_title": "2026年12月",
   "income": 6014.87,
   "prev_income": 3989.29,
-  "expense": 2183.52,
+  "expense": 2235.37,
   "prev_expense": 4035.93,
-  "balance": 3831.35,
-  "mom_diff": -1852.41,
-  "mom_pct": -45.9,
+  "balance": 3779.5,
+  "mom_diff": -1800.56,
+  "mom_pct": -44.6,
   "max_single": {
    "merchant": "ZELLE TO JIN LIU",
    "amount": 1587.0,
    "date": "2026-12-10"
   },
   "refunds": 10.01,
-  "ytd_expense": 18798.2,
-  "daily_avg": 72.78,
-  "days_used": 30,
-  "expense_bar_pct": 36.3
+  "ytd_expense": 18850.05,
+  "daily_avg": 72.11,
+  "days_used": 31,
+  "expense_bar_pct": 37.2
  },
  "categories": [
   {
    "name": "餐饮",
-   "amount": 260.64
+   "amount": 262.49
   },
   {
    "name": "超市",
@@ -246,7 +246,7 @@ const DATA = /*DATA_START*/
   },
   {
    "name": "交通",
-   "amount": 0.0
+   "amount": 50.0
   },
   {
    "name": "娱乐",
@@ -273,27 +273,32 @@ const DATA = /*DATA_START*/
    "amount": 0.0
   }
  ],
- "total_expense": 2183.52,
+ "total_expense": 2235.37,
  "pie": [
   {
    "name": "转账",
    "amount": 1677.0,
-   "pct": 76.8
+   "pct": 75.0
   },
   {
    "name": "餐饮",
-   "amount": 260.64,
-   "pct": 11.9
+   "amount": 262.49,
+   "pct": 11.7
   },
   {
    "name": "购物",
    "amount": 220.5,
-   "pct": 10.1
+   "pct": 9.9
+  },
+  {
+   "name": "交通",
+   "amount": 50.0,
+   "pct": 2.2
   },
   {
    "name": "超市",
    "amount": 25.38,
-   "pct": 1.2
+   "pct": 1.1
   }
  ],
  "top10": [
@@ -328,6 +333,12 @@ const DATA = /*DATA_START*/
    "cat": "餐饮"
   },
   {
+   "date": "2026-12-30",
+   "merchant": "Flipturn",
+   "amount": 50.0,
+   "cat": "交通"
+  },
+  {
    "date": "2026-12-01",
    "merchant": "Muji",
    "amount": 46.61,
@@ -350,12 +361,6 @@ const DATA = /*DATA_START*/
    "merchant": "Walmart",
    "amount": 25.38,
    "cat": "超市"
-  },
-  {
-   "date": "2026-12-01",
-   "merchant": "Temu",
-   "amount": 22.32,
-   "cat": "购物"
   }
  ],
  "top_merchants": [
@@ -392,22 +397,18 @@ const DATA = /*DATA_START*/
    ]
   },
   {
-   "name": "Muji",
-   "amount": 46.61,
+   "name": "Flipturn",
+   "amount": 50.0,
    "count": 1,
    "cats": [
-    "购物"
+    "交通"
    ]
   }
  ],
  "daily": {
-  "start": "2026-12-02",
-  "end": "2026-12-29",
+  "start": "2026-12-03",
+  "end": "2026-12-30",
   "days": [
-   {
-    "date": "2026-12-02",
-    "amount": -10.01
-   },
    {
     "date": "2026-12-03",
     "amount": 29.66
@@ -515,20 +516,40 @@ const DATA = /*DATA_START*/
    {
     "date": "2026-12-29",
     "amount": 19.38
+   },
+   {
+    "date": "2026-12-30",
+    "amount": 51.85
    }
   ],
   "max": {
    "date": "2026-12-10",
    "amount": 1587.0,
-   "index": 8
+   "index": 7
   },
   "min": {
-   "date": "2026-12-02",
-   "amount": -10.01,
-   "index": 0
+   "date": "2026-12-05",
+   "amount": 0.0,
+   "index": 2
   }
  },
  "recent": [
+  {
+   "date": "2026-12-30",
+   "merchant": "Flipturn",
+   "amount": 50.0,
+   "cat": "交通",
+   "account": "CREDIT CARD …5804",
+   "status": "待入账"
+  },
+  {
+   "date": "2026-12-30",
+   "merchant": "365 VEND 5",
+   "amount": 1.85,
+   "cat": "餐饮",
+   "account": "CREDIT CARD …5804",
+   "status": "待入账"
+  },
   {
    "date": "2026-12-29",
    "merchant": "Eataly",
@@ -632,14 +653,6 @@ const DATA = /*DATA_START*/
    "cat": "餐饮",
    "account": "CREDIT CARD …5804",
    "status": "已入账"
-  },
-  {
-   "date": "2026-12-01",
-   "merchant": "ZELLE TO ZIQI",
-   "amount": 120.0,
-   "cat": "美容",
-   "account": "Everyday Checking ...0436 …0436",
-   "status": "已入账"
   }
  ],
  "monthly": [
@@ -723,16 +736,16 @@ const DATA = /*DATA_START*/
   {
    "ym": "2026-12",
    "income": 6014.87,
-   "expense": 2183.52,
-   "balance": 3831.35,
-   "rate": 63.7
+   "expense": 2235.37,
+   "balance": 3779.5,
+   "rate": 62.8
   }
  ],
  "monthly_total": {
   "income": 69672.66,
-  "expense": 18798.2,
-  "balance": 50874.46,
-  "rate": 73.0
+  "expense": 18850.05,
+  "balance": 50822.61,
+  "rate": 72.9
  },
  "combo": {
   "max": 9834.7,
